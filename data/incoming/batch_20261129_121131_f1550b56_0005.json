@@ -1,0 +1,9 @@
+{
+    "order_id": "ORD005",
+    "customer_id": "C005",
+    "product": "Tablet",
+    "category": "Electronics",
+    "quantity": 4,
+    "price": 41537,
+    "event_time": "2026-11-29T12:11:31.788987"
+}

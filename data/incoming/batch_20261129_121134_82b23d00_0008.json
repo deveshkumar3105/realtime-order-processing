@@ -1,0 +1,9 @@
+{
+    "order_id": "ORD008",
+    "customer_id": "C008",
+    "product": "Monitor",
+    "category": "Electronics",
+    "quantity": 5,
+    "price": 99587,
+    "event_time": "2026-11-29T12:11:34.799160"
+}

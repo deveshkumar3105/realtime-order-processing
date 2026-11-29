@@ -1,0 +1,9 @@
+{
+    "order_id": "ORD004",
+    "customer_id": "C004",
+    "product": "Smartwatch",
+    "category": "Electronics",
+    "quantity": 6,
+    "price": 27424,
+    "event_time": "2026-11-29T12:11:30.783616"
+}

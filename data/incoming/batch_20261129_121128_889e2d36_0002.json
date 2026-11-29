@@ -1,0 +1,9 @@
+{
+    "order_id": "ORD002",
+    "customer_id": "C002",
+    "product": "iPhone",
+    "category": "Electronics",
+    "quantity": 6,
+    "price": 35623,
+    "event_time": "2026-11-29T12:11:28.773584"
+}

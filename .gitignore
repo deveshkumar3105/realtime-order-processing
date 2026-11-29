@@ -1,0 +1,21 @@
+# Python virtual environments and bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+
+# Generated Spark output, checkpoints, and run logs
+# /output/
+# /checkpoints/
+/logs/
+
+# macOS and common editor files
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,9 @@
+{
+    "order_id": "ORD020",
+    "customer_id": "C020",
+    "product": "Air Conditioner",
+    "category": "Home Appliances",
+    "quantity": 9,
+    "price": 27216,
+    "event_time": "2026-11-29T12:11:46.844458"
+}

@@ -1,0 +1,9 @@
+{
+    "order_id": "ORD007",
+    "customer_id": "C007",
+    "product": "Mouse",
+    "category": "Electronics",
+    "quantity": 8,
+    "price": 52753,
+    "event_time": "2026-11-29T12:11:33.793899"
+}

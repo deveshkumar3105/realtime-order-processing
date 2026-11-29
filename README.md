@@ -56,25 +56,28 @@ On Windows, activate the environment with `.venv\\Scripts\\activate` instead of 
 
 ## Run the demo
 
-Open two terminals, activate the virtual environment in each, and change to the project root.
-
-In **Terminal 1**, start the streaming consumer first:
+Activate the virtual environment from the project root, install dependencies, then run the all-in-one launcher:
 
 ```bash
-python src/streaming_file.py
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+chmod +x run_demo.sh
+./run_demo.sh
 ```
 
-The consumer remains active and checks for input files. Spark may process files already present when it starts. Each micro-batch writes Parquet output and records progress in the checkpoint.
+The launcher starts the Spark streaming consumer and Streamlit dashboard, then generates 20 orders. Open <http://localhost:8501>. Press **Ctrl+C** in the launcher terminal to stop the services; Spark receives an interrupt so it can save checkpoint progress. Logs are written under `logs/`.
 
-In **Terminal 2**, start the order generator:
+On Windows, run the Spark consumer and dashboard in separate terminals using the commands in the sections below; `run_demo.sh` requires Bash.
+
+## Run the dashboard separately
+
+Install dependencies from `requirements.txt`, then start Streamlit from the project root:
 
 ```bash
-python src/generate_orders.py
+streamlit run app.py
 ```
 
-The generator writes one pretty-printed JSON document per file, with a one-second pause between files. The consumer sets `multiLine=true` to read that JSON format. The generator currently writes up to 20 products as `batch_0001.json` through `batch_0020.json`.
-
-To stop the consumer, press **Ctrl+C** in Terminal 1. Stop it gracefully before restarting it with the same checkpoint.
+Open the local URL printed by Streamlit. The dashboard reads incoming JSON files and Parquet output, and shows order totals, category and product counts, and recent records. Start the streaming consumer and generator in separate terminals as described above. Use **Refresh data** after new batches are written.
 
 ## Inspect the Parquet output
 

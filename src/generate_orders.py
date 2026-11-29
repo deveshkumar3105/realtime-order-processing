@@ -3,6 +3,7 @@ import time
 import json
 import random
 from pathlib import Path
+from uuid import uuid4
 
 
 project_dir = Path(__file__).resolve().parent.parent
@@ -65,7 +66,9 @@ for i, product in enumerate(products, start=1):
 
     # Convert sample_data to json
     # Place this json to a file
-    filepath = project_dir / "data" / "incoming" / f'batch_{i:04d}.json'
+    # Spark's file source ignores paths it has already processed. Use a fresh
+    # filename each run so generated orders are picked up after a restart.
+    filepath = project_dir / "data" / "incoming" / f'batch_{datetime.now():%Y%m%d_%H%M%S}_{uuid4().hex[:8]}_{i:04d}.json'
     with open(filepath, 'w' , encoding="utf-8") as f:
         json.dump(sample_data,f,indent=4)
 
