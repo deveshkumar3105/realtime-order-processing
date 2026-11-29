@@ -1,0 +1,4 @@
+v1
+{"path":"file:///Users/deveshkumar/Documents/realtime-order-processing-mock/data/incoming/batch_0001.json","timestamp":1795771455824,"batchId":0}
+{"path":"file:///Users/deveshkumar/Documents/realtime-order-processing-mock/data/incoming/batch_0002.json","timestamp":1795771457832,"batchId":0}
+{"path":"file:///Users/deveshkumar/Documents/realtime-order-processing-mock/data/incoming/batch_0003.json","timestamp":1795771459839,"batchId":0}

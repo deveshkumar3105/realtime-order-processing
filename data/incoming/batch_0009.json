@@ -1,0 +1,9 @@
+{
+    "order_id": "ORD009",
+    "customer_id": "C009",
+    "product": "Shoes",
+    "category": "Fashion",
+    "quantity": 6,
+    "price": 26523,
+    "event_time": "2026-11-29T11:45:45.053937"
+}

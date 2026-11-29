@@ -1,0 +1,9 @@
+{
+    "order_id": "ORD013",
+    "customer_id": "C013",
+    "product": "Backpack",
+    "category": "Fashion",
+    "quantity": 5,
+    "price": 24665,
+    "event_time": "2026-11-29T11:45:49.075522"
+}

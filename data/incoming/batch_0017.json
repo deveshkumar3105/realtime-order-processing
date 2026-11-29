@@ -1,0 +1,9 @@
+{
+    "order_id": "ORD017",
+    "customer_id": "C017",
+    "product": "Refrigerator",
+    "category": "Home Appliances",
+    "quantity": 3,
+    "price": 15718,
+    "event_time": "2026-11-29T11:45:53.096021"
+}

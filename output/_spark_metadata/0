@@ -1,0 +1,4 @@
+v1
+{"path":"file:///Users/deveshkumar/Documents/realtime-order-processing-mock/output/part-00000-9cbca0df-ebc4-44d6-a30b-b86a3bca537c-c000.snappy.parquet","size":2195,"isDir":false,"modificationTime":1795862878508,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///Users/deveshkumar/Documents/realtime-order-processing-mock/output/part-00001-2f602319-2089-4408-96d0-5d32989e3106-c000.snappy.parquet","size":2168,"isDir":false,"modificationTime":1795862878508,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///Users/deveshkumar/Documents/realtime-order-processing-mock/output/part-00002-7217016c-29c9-4791-b048-a8c4d8b98e8d-c000.snappy.parquet","size":2167,"isDir":false,"modificationTime":1795862878508,"blockReplication":1,"blockSize":33554432,"action":"add"}

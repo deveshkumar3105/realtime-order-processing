@@ -1,0 +1,9 @@
+{
+    "order_id": "ORD006",
+    "customer_id": "C006",
+    "product": "Keyboard",
+    "category": "Electronics",
+    "quantity": 4,
+    "price": 27822,
+    "event_time": "2026-11-29T11:45:42.035341"
+}

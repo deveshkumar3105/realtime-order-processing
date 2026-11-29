@@ -1,0 +1,9 @@
+{
+    "order_id": "ORD001",
+    "customer_id": "C001",
+    "product": "Laptop",
+    "category": "Electronics",
+    "quantity": 4,
+    "price": 20831,
+    "event_time": "2026-11-29T11:45:37.003046"
+}

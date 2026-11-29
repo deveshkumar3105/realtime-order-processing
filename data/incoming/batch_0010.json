@@ -1,0 +1,9 @@
+{
+    "order_id": "ORD010",
+    "customer_id": "C010",
+    "product": "T-Shirts",
+    "category": "Fashion",
+    "quantity": 4,
+    "price": 53346,
+    "event_time": "2026-11-29T11:45:46.059272"
+}

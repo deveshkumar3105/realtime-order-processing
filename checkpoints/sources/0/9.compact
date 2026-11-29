@@ -1,0 +1,13 @@
+v1
+{"path":"file:///Users/deveshkumar/Documents/realtime-order-processing-mock/data/incoming/batch_0001.json","timestamp":1795771455824,"batchId":0}
+{"path":"file:///Users/deveshkumar/Documents/realtime-order-processing-mock/data/incoming/batch_0002.json","timestamp":1795771457832,"batchId":0}
+{"path":"file:///Users/deveshkumar/Documents/realtime-order-processing-mock/data/incoming/batch_0003.json","timestamp":1795771459839,"batchId":0}
+{"path":"file:///Users/deveshkumar/Documents/realtime-order-processing-mock/data/incoming/batch_0004.json","timestamp":1795932676138,"batchId":1}
+{"path":"file:///Users/deveshkumar/Documents/realtime-order-processing-mock/data/incoming/batch_0005.json","timestamp":1795932677144,"batchId":2}
+{"path":"file:///Users/deveshkumar/Documents/realtime-order-processing-mock/data/incoming/batch_0006.json","timestamp":1795932678148,"batchId":3}
+{"path":"file:///Users/deveshkumar/Documents/realtime-order-processing-mock/data/incoming/batch_0007.json","timestamp":1795932679153,"batchId":4}
+{"path":"file:///Users/deveshkumar/Documents/realtime-order-processing-mock/data/incoming/batch_0008.json","timestamp":1795932680158,"batchId":5}
+{"path":"file:///Users/deveshkumar/Documents/realtime-order-processing-mock/data/incoming/batch_0009.json","timestamp":1795932681164,"batchId":6}
+{"path":"file:///Users/deveshkumar/Documents/realtime-order-processing-mock/data/incoming/batch_0010.json","timestamp":1795932682166,"batchId":7}
+{"path":"file:///Users/deveshkumar/Documents/realtime-order-processing-mock/data/incoming/batch_0011.json","timestamp":1795932683172,"batchId":8}
+{"path":"file:///Users/deveshkumar/Documents/realtime-order-processing-mock/data/incoming/batch_0012.json","timestamp":1795932684178,"batchId":9}

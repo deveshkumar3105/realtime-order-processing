@@ -1,0 +1,9 @@
+{
+    "order_id": "ORD012",
+    "customer_id": "C012",
+    "product": "Jacket",
+    "category": "Fashion",
+    "quantity": 3,
+    "price": 25939,
+    "event_time": "2026-11-29T11:45:48.070407"
+}
